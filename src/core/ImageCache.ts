@@ -32,7 +32,7 @@ export class ImageCache {
         return null;
     }
 
-    reserve(key: string, value: any, reservationId: number): void {
+    reserve(key: string, value: any, reservationId: number | undefined): void {
         if (!this._items[key]) {
             this._items[key] = {
                 bitmap: value,
