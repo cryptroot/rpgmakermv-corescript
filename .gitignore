@@ -56,3 +56,6 @@ todo.md
 corescript/**/*
 corescript.zip
 package-lock.json
+
+# Ignore testing data directory until conversion is complete
+data/
