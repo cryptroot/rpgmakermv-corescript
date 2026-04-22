@@ -1,15 +1,28 @@
-/**
- * rpg_core module barrel export.
- * Converted in Phase 2. All classes from js/rpg_core/ will be exported here.
- *
- * Conversion order (mirrors rpg_core.json):
- *   ProgressWatcher, Utils, CacheEntry, CacheMap, ImageCache, RequestQueue,
- *   Point, Rectangle, Bitmap, Graphics, Input, TouchInput, Sprite, Tilemap,
- *   ShaderTilemap, TilingSprite, ScreenSprite, Window, WindowLayer, Weather,
- *   ToneFilter, ToneSprite, Stage, WebAudio, Html5Audio, JsonEx, Decrypter,
- *   ResourceHandler
- */
-
-// TODO(phase-2): add exports as each class is converted
-
-export {};
+export { ProgressWatcher } from './ProgressWatcher';
+export { Utils } from './Utils';
+export { CacheEntry } from './CacheEntry';
+export { CacheMap } from './CacheMap';
+export { ImageCache } from './ImageCache';
+export { RequestQueue } from './RequestQueue';
+export { Point } from './Point';
+export { Rectangle } from './Rectangle';
+export { Bitmap } from './Bitmap';
+export { Graphics } from './Graphics';
+export { Input } from './Input';
+export { TouchInput } from './TouchInput';
+export { Sprite } from './Sprite';
+export { Tilemap } from './Tilemap';
+export { ShaderTilemap } from './ShaderTilemap';
+export { TilingSprite } from './TilingSprite';
+export { ScreenSprite } from './ScreenSprite';
+export { Window } from './Window';
+export { WindowLayer } from './WindowLayer';
+export { Weather } from './Weather';
+export { ToneFilter } from './ToneFilter';
+export { ToneSprite } from './ToneSprite';
+export { Stage } from './Stage';
+export { WebAudio } from './WebAudio';
+export { Html5Audio } from './Html5Audio';
+export { JsonEx } from './JsonEx';
+export { Decrypter } from './Decrypter';
+export { ResourceHandler } from './ResourceHandler';

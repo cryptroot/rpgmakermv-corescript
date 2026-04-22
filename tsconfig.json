@@ -17,7 +17,23 @@
     "rootDir": "./src",
     "declaration": true,
     "declarationDir": "./dist-ts/types",
-    "sourceMap": true
+    "sourceMap": true,
+    "paths": {
+      "@utils": ["./src/utils/index.ts"],
+      "@utils/*": ["./src/utils/*"],
+      "@core": ["./src/core/index.ts"],
+      "@core/*": ["./src/core/*"],
+      "@managers": ["./src/managers/index.ts"],
+      "@managers/*": ["./src/managers/*"],
+      "@objects": ["./src/objects/index.ts"],
+      "@objects/*": ["./src/objects/*"],
+      "@scenes": ["./src/scenes/index.ts"],
+      "@scenes/*": ["./src/scenes/*"],
+      "@sprites": ["./src/sprites/index.ts"],
+      "@sprites/*": ["./src/sprites/*"],
+      "@windows": ["./src/windows/index.ts"],
+      "@windows/*": ["./src/windows/*"]
+    }
   },
   "include": ["src/**/*.ts"],
   "exclude": ["node_modules", "dist", "dist-ts", "js"]
