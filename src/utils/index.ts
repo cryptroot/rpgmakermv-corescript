@@ -5,9 +5,7 @@
  * Import from '@utils' in module code.
  */
 
-// TODO(phase-1): export * from './number';
-// TODO(phase-1): export * from './string';
-// TODO(phase-1): export * from './array';
-// TODO(phase-1): export * from './math';
-
-export {};
+export * from './number';  // clamp, mod, padZero
+export * from './string';  // format
+export * from './array';   // arrayEquals
+export * from './math';    // randomInt
